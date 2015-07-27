@@ -1,6 +1,6 @@
 Welcome to the Kendo wiki!
 
-## Definition
+## Definitions
 
 - **Rule**: defines the properties of a rule. for example, resource, role, user-identifier, control status...etc.
 
