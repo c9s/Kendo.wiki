@@ -4,7 +4,7 @@ Welcome to the Kendo wiki!
 
 - **Rule**: defines the properties of a rule. for example, resource, role, user-identifier, control status...etc.
 
-- **Action**: the action of a rule, can be deny or allow.
+- **Action**: the action of a rule, valid value can be deny or allow.
 
 - **Rule Set**: defines one or more *Rule* for specific users or roles, the rule objects can be role-based rule class or user-based rule class. It does not contain the access control status.
 
@@ -23,7 +23,6 @@ Welcome to the Kendo wiki!
 - **DatabaseAccessControl**: manages the configuration of RuleSet objects from database.
 
 - **Authorizer**: given an user object, validate the permission by its role or user identifier.
-
 
 ## API
 
