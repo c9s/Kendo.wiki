@@ -20,19 +20,34 @@ Welcome to the Kendo wiki!
 
 - **RuleSet**: contains one or more **Rule** for specific users or roles, the rule objects can be role-based rule class or user-based rule class.
 
-- **ControlAdapter**: manages the configuration of RuleSet objects. An *AccessControl** class may contains one or more RuleSet objects.
+- **ControlAdapter**: manages the configuration of RuleSet objects. It may contains one or more RuleSet objects.
 
 - **PDOControlAdapter**: manages the configuration of RuleSet objects from database.
 
 - **Authorizer**: given an user object, validate the permission by its role or user identifier.
 
+- **UserAuthorizer**
+
+- **RoleAuthorizer**
+
 ## API
 
 ### Authorizer
 
-### DatabaseAccessControl
+```php
+$userAuthorizer = new UserAuthorizer($ruleLoader);
+$userAuthorizer->authorize($user, 'product', 'create');
 
-### AccessControl
+$roleAuthorizer = new RoleAuthorizer($ruleLoader);
+$roleAuthorizer->authorize($user, 'product' ,'create');
+
+$authorizer = new ChainedAuthorizer($userAuthorizer, $roleAuthorizer);
+$authorizer->authorize($user, 'product', 'create');
+```
+
+### PDOControlAdapter
+
+### ControlAdapter
 
 ### Rule
 
