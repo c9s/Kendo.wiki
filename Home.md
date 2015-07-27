@@ -10,13 +10,15 @@ Welcome to the Kendo wiki!
 
 - **Resource**: the resource used in the system, which can be "controller action", "model", "collection", "route" or anything.
 
+- **Operation**: an operation that can be happened on a resource, which can be "create", "update", "delete" or any customized identifier (string).
+
 ## Components
 
-- **RoleBasedRule**: role-based rule class. (may contain the access control status for specific rule).
+- **RoleBasedRule**: role-based **Rule**. (may contain the access control status for specific rule).
 
-- **UserBasedRule**: user-based rule class. (may contain the access control status for specific user).
+- **UserBasedRule**: user-based **Rule**. (may contain the access control status for specific user).
 
-- **RuleSet**: contains one or more *Rule* for specific users or roles, the rule objects can be role-based rule class or user-based rule class. It does not contain the access control status.
+- **RuleSet**: contains one or more **Rule** for specific users or roles, the rule objects can be role-based rule class or user-based rule class.
 
 - **AccessControl**: manages the configuration of RuleSet objects. An *AccessControl** class may contains one or more RuleSet objects.
 
