@@ -6,7 +6,7 @@ Welcome to the Kendo wiki!
 
 - **Action**: the action of a rule, valid value can be deny or allow.
 
-- **Rule Set**: defines one or more **Rule** for specific users or roles, the rule objects can be role-based rule class or user-based rule class. It does not contain the access control status.
+- **Rule Set**: defines one or more **Rule** for user or role.
 
 - **Resource**: the resource used in the system, which can be "controller action", "model", "collection", "route" or anything.
 
