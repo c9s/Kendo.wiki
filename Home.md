@@ -6,9 +6,9 @@ Welcome to the Kendo wiki!
 
 - **Action**: the action of a rule, valid value can be deny or allow.
 
-- **Rule Set**: defines one or more **Rule** for user or role.
-
 - **Resource**: the resource used in the system, which can be "controller action", "model", "collection", "route" or anything.
+
+- **Rule Set**: defines one or more **Rule** for user or role. It also contains the resource information used in the rules.
 
 - **Operation**: an operation that can be happened on a resource, which can be "create", "update", "delete" or any customized identifier (string).
 
